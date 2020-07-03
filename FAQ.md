@@ -1,6 +1,6 @@
 Answers to frequently asked questions. Please check these before asking on Discord, Spigot, GitHub, or others!
 
-## Uploading images
+---
 
 ### What kind of link can I use with `/tomap`?
 
@@ -13,11 +13,17 @@ Some examples:
 - this link, a direct link to an image, is valid: https://i.imgur.com/MT0Ruv9.png
 - this link, a link to the imgur webpage containing the image, is not: https://imgur.com/MT0Ruv9
 
-If the `/tomap` command errors with “The given URL is not a valid image”, you probably gave a wrong link, to something else than a image directly. To check that, make sure there is no webpage around the image. You can also right-click the image you want and selecting “Copy image URL” (or similar) to get the direct link to the image in your clipboard.
+If the `/tomap` command errors with “The given URL is not a valid image”, you probably gave a wrong link, to something else than a image directly.
+
+**To check that, make sure there is no webpage around the image.** You can also right-click the image you want and selecting “Copy image URL” (or similar) to get the direct link to the image in your clipboard.
+
+---
 
 ### I get `HTTP error: 404 Not Found`. What does it means and what can I do?
 
 This means ImageOnMap was unable to find an image at the URL you given. Double-check the spelling, and ensure the image still exist. If nothing work, you can try to re-host the file somewhere else—[you can use imgur](https://imgur.com/upload?beta), for example.
+
+---
 
 ### What about `HTTP error: 403 Forbidden`?
 
@@ -27,11 +33,13 @@ Although we have added some workarounds to avoid this problem in common cases, I
 
 The same tip apply for any error message starting with `HTTP error`, except for 404, as explained above.
 
-## Rendering images on Minecraft
+---
 
 ### Can I send GIFs?
 
 Yes, but they won't animate.
+
+---
 
 ### I sent a big image and ImageOnMap gave me a “splatter map”. What's that, and how can I use it?
 
@@ -40,6 +48,8 @@ To display big images on a server using maps, you'll have to place a lot of maps
 A splatter map will do that for you: it contains as many maps as needed to render the image you sent. To use them, place on a wall, a floor or a ceiling, as many item frames as needed (the amount required is written on the splatter map's tooltip), then place the map like any map on the bottom-left corner of the item frames. ImageOnMap will place all other maps for you.
 
 To remove the whole poster at once, remove any map from it while sneaking.
+
+---
 
 ### Can I resize the image automatically?
 
@@ -52,9 +62,13 @@ Yes.
 
 All of this is to resize the image to a single map. If you want to resize it to multiple maps, add the width and height at the end. As example, if you want to resize an image to a 4×2 blocs surface (width × height), ensuring the whole surface is covered without distortion, use `/tomap <url> resize-covered 4 2`.
 
+---
+
 ### I want to craft images specifically for Minecraft. What is the corresponding size of a single map?
 
 128px × 128px.
+
+---
 
 ### Colours are bad! What can I do?
 
@@ -62,7 +76,7 @@ Sadly, Minecraft cannot render all colours. We are limited to [a small subset of
 
 The next version will feature _dithering_, a technical process to optimise the colours used to render map. That will enhance the overall quality of all images, including past ones.
 
-## Administrative questions
+---
 
 ### ImageOnMap is way too open. Can I restrict its usage?
 
