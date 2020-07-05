@@ -74,7 +74,7 @@ All of this is to resize the image to a single map. If you want to resize it to 
 
 Sadly, Minecraft cannot render all colours. We are limited to [a small subset of colours listed on this page](https://minecraft.gamepedia.com/Map_item_format#Color_table). We try to approximate colors as best as we can but we're aware that's not always perfect.
 
-The next version will feature _dithering_, a technical process to optimise the colours used to render map. That will enhance the overall quality of all images, including past ones.
+The next version will feature _dithering_, a technical process to optimise the colours used to render the map. That will enhance the overall quality of all images, including past ones.
 
 ---
 
