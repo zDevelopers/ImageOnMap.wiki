@@ -15,7 +15,7 @@ Some examples:
 
 If the `/tomap` command errors with “The given URL is not a valid image”, you probably gave a wrong link, to something else than a image directly.
 
-**To check that, make sure there is no webpage around the image.** You can also right-click the image you want and selecting “Copy image URL” (or similar) to get the direct link to the image in your clipboard.
+**To check that, make sure there is no webpage around the image.** You can also right-click the image you want and select “Copy image URL” (or similar) to get the direct link to the image in your clipboard.
 
 ---
 
